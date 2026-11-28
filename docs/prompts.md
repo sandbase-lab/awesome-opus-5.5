@@ -6,10 +6,10 @@ English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../R
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (15)
-- [Motion graphics](#motion-graphics) (27)
+- [3D scenes](#3d-scene) (14)
+- [Motion graphics](#motion-graphics) (29)
 - [Games](#game) (3)
-- [Product UI](#ui-demo) (10)
+- [Product UI](#ui-demo) (9)
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (13)
 - [Launch films](#launch-film) (5)
@@ -161,25 +161,6 @@ asked it to build a cyberpunk city with flying cars. as detailed as possible
 the future looks crazyyy 👀
 ```
 
-### Interactive 3D simulation of a V8 engine
-
-[@elvar_official](https://x.com/elvar_official/status/2115882221319958984) · 0:26 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2115882221319958984/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115882221319958984?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-Claude Opus 5.5 just built me a V8 I can stop mid-explosion.
-
-The result is getting out of hand.
-
-> Every piston runs on the exact slider-crank math, so the rev counter, the valve chart and the pressure curve all read the same number.
-> The crank is cross-plane, journals 90° apart, firing 1-8-4-3-6-5-7-2.
-> At 700 rpm it plays at 1/20 speed: 210° of crank a second, slow enough to watch a single intake.
-> 101.6 mm bore, 89 mm stroke, 8 cylinders: 5.8 L.
-
-Same rule as every machine in the article: the model first, the drawing after.
-
-Every prompt for builds like this is in the article below 👇
-```
-
 ### Mechanical model teardown simulated in Three.js
 
 [@elvar_official](https://x.com/elvar_official/status/2116192984299344372) · 0:24 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2116192984299344372/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2116192984299344372?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
@@ -271,16 +252,16 @@ Sound is still very weak (even in Fable) - so I'm cooking a plugin for Claude to
  Try this prompt with any [OBJECT] 👇
 ```
 
-### Endless papercraft world in Three.js
+### Paper rails built with Opus 5.5 and Three.js
 
-[@xikhar](https://x.com/xikhar/status/2122682962647122403) · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2122682962647122403/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2122682962647122403?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+[@xikhar](https://x.com/xikhar/status/2126470165609222301) · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2126470165609222301/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126470165609222301?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
 
 ```text
-Papertrails: an endless papercraft world that pops up around you.
+The paper rails. Opus 5.5 + three.js
 
-Built with Fable 5.2 and Opus 5.5, runs in the browser with three.js
+Also so happy to see many people use papercraft to build things.
 
-Full prompt and workflow steps below.
+try the skill: npx skills add xikhar/papercraft
 ```
 
 <a id="motion-graphics"></a>
@@ -892,6 +873,69 @@ PROPS. Every noun in the script gets a visual. Money, letters, weapons, food and
 EXPRESSIONS. Give each lead at least five heads: neutral, blink, a…
 ```
 
+### Video generated using Seedance and Opus
+
+[@Viniai_](https://x.com/Viniai_/status/2126281185588555807) · [Watch](https://www.sandbase.ai/lab/media/x/seedance-2-5/2126281185588555807/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126281185588555807?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+This AI video is an Absolute Masterpiece🔥
+
+Opus 5.5 with Seedance 2.5 is unbelievablev
+
+Prompt below:
+```
+
+### Old school cartoon style animation in code
+
+[@wayofzorro](https://x.com/wayofzorro/status/2126505611126849543) · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2126505611126849543/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126505611126849543?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+BRO.. I think this old-school cartoon style is about to blow up on YouTube shorts.
+
+Look at the details. A guy hears bad news, his jaw drops, his beard drops with it.. and the guy behind him quietly takes one step back. That's the kind of stuff I want people catching on the second watch.
+
+So I put together a prompt for Opus 5.5 that takes a story and draws the whole thing in code. The characters, the backgrounds, even the little chips in the wall behind them. I built it with lower-end PCs and less powerful models in mind too.
+
+My advice? Run the 10-second test first. You'll know pretty quick if that smirk looks smug or if your guy just needs to see a dentist 😂
+
+Giving you the full prompt for free as always. Save this one 👇
+
+THE PROMPT
+
+I want you to turn my story into a vertical animated short that looks like somebody drew it by hand, inked it on cels and pulled it off an old cartoon reel. Draw the whole thing in code. No image generators, video generators, stock art or photos.
+
+1. Start by asking me four things
+
+- What's the story? I can give you a true event, a legend, a "what if," or just a topic. If I only give you a topic, pitch me five specific story ideas to choose from.
+- How long are we going? Default to 60 to 90 seconds, with the option to make a 10-second test scene.
+- What are we doing for voice? I can upload a voiceover, record a script you write, or go captions only.
+- Am I uploading reference frames or a sound effects pack?
+
+You decide the era, cast, locations and palette based on the story. If I give you references, study them at full size, then zoom in until you can see how the strokes taper, where the shadows break and what happens around the edges of the color.
+
+2. Give me a story people actually want to finish
+
+Open with one short line, in present tense, right in the middle of the worst or strangest thing that happens. Then tell me who this person is, what they wanted, where things went sideways and what the twist changes. Finish with one line that lands.
+
+Keep the sentences short enough to say out loud. Aim for about 3.5 words per second with very little dead air. That gives you roughly 210 words for a minute. For a true story, check every factual claim and flag anything you couldn't confirm.
+
+Give me three title options built around a specific action or outcome. Use formats like "He [did X] for [Y]" or "How [someone] [achieved an outcome]."
+
+3. Make the cast recognizable before anybody says a word
+
+Design an original cast and new sets for every story. Keep the drawing style consistent across videos. Leave characters from existing channels and reference images alone. Historical figures who have died can appear as caricatures. Exclude real living people.
+
+Give every character a silhouette I could pick out from across the room and one feature I'll remember. Maybe one guy is all jaw, another is tall and narrow with a nose that enters the shot before he does, and the shortest one has a single gold tooth. Give them oversized, uneven heads with the smaller features crowded toward the middle. Draw the leads in full detail. Use the same pen with fewer marks for extras.
+
+Show age and weight in the shape of the face. Draw the second chin, the stacked bags under the eyes, the folds running from nose to jowl. Let wrinkles follow the skull. Give the eyes hooded lids, lilac whites and a heavy lash line. Use solid black or pale shapes with barbed edges for facial hair.
+
+Give each lead at least five head drawings covering neutral, blink, anger, smugness or joy, and shock. Add grief or fear when the story calls for it. On shock, open the eyes into big lilac discs with pinprick pupils. On anger, drive the brows down, shrink the pupils and flare the nostrils.
+
+When someone opens their mouth, move the jaw, chin, jowls and beard together. Draw the lip rim, dark interior, tongue and both rows of individual teeth. Show the gums on a big grin and make sure the moustache clears it.
+
+Draw each hand separately, one lit and one sha…
+```
+
 <a id="game"></a>
 
 ## Games
@@ -1172,32 +1216,6 @@ p.s: works on most Samsung, LG and Google TV sets from the last few years.
 Find full prompt below
 
 Then read the article below on how to reverse-engineer anything
-```
-
-### Home network device management with Claude Code
-
-[@0xCodila](https://x.com/0xCodila/status/2113353404470964375) · 0:19 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2113353404470964375/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2113353404470964375?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-F*ck YES... Claude Opus 5.5 just reverse-engineered my home
-
-one prompt found every device on my Wi-Fi - now one chat runs them all
-
-try with yours, here's step by step guide:
-
-step 1 → copy prompt below and paste it into Claude Code on a computer on your home Wi-Fi
-
-step 2 → It scans your whole network and names everey device it finds, brand and model where it can
-
-step 3 → for each one it tells you what's wrong and what it can fix or improve
-
-step 4 → pick the devices to take over, it backs up each one first
-
-step 5 → passwords go into your keychain with one command, never into the chat
-
-step 6 + the result → say yes and Claude fixes your slow Wi-Fi, cuts ads and bloat on your TV, sets schedules on your AC and much more (every change has an undo)
-
-Change your life today. Then read article below on full reverse-engineering:
 ```
 
 ### Home security drone app demo with DJI

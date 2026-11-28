@@ -648,7 +648,7 @@
   "durationMs": 240033,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2102987981695132140/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2102987981695132140/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2102987981695132140"
  },
@@ -779,24 +779,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103137597631701188/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103137597631701188"
- },
- {
-  "id": "2103145510081052909",
-  "title": "Claude Opus 5.5 vs GPT-6 Sol game development",
-  "title_zh": "Opus 5.5与GPT-6 Sol游戏开发对比",
-  "category": "comparison",
-  "author": {
-   "handle": "quadcode_ai",
-   "name": "Quadcode AI ⚡"
-  },
-  "postUrl": "https://x.com/quadcode_ai/status/2103145510081052909",
-  "createdAt": "2026-09-24T15:32:18.000Z",
-  "durationMs": 30041,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103145510081052909/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103145510081052909/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103145510081052909"
  },
  {
   "id": "2103151003272962130",
@@ -1531,24 +1513,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104085484347818226"
  },
  {
-  "id": "2104093497561436573",
-  "title": "Promo video for a 3D printable PCB enclosure",
-  "title_zh": "3D打印PCB外壳的宣传视频",
-  "category": "launch-film",
-  "author": {
-   "handle": "VectorCrossProd",
-   "name": "Nigel Hungerford-Symes"
-  },
-  "postUrl": "https://x.com/VectorCrossProd/status/2104093497561436573",
-  "createdAt": "2026-09-27T06:19:16.000Z",
-  "durationMs": 10000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104093497561436573/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104093497561436573/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104093497561436573"
- },
- {
   "id": "2104094723887501736",
   "title": "Interactive 3D rocket engine explainer in browser",
   "title_zh": "可在浏览器拆解交互的3D火箭引擎原理解析",
@@ -1870,7 +1834,7 @@
   "durationMs": 15000,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104618175803609305/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104618175803609305/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104618175803609305"
  },
@@ -2730,24 +2694,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108241529726984328/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2108241529726984328"
- },
- {
-  "id": "2108285651850604810",
-  "title": "Animated folktale film breakdown",
-  "title_zh": "民间故事两分钟动画短片及流程",
-  "category": "explainer",
-  "author": {
-   "handle": "joshua_cleopas",
-   "name": "Joshua Cleopas"
-  },
-  "postUrl": "https://x.com/joshua_cleopas/status/2108285651850604810",
-  "createdAt": "2026-10-08T19:57:24.000Z",
-  "durationMs": 154458,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108285651850604810/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108285651850604810/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2108285651850604810"
  },
  {
   "id": "2108369354991759658",
@@ -3638,24 +3584,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2110450567956811893"
  },
  {
-  "id": "2110453070236922090",
-  "title": "Interactive 3D office for AI workers in Three.js",
-  "title_zh": "Three.js运行的AI员工3D办公室场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "anxuanng",
-   "name": "An Xuan"
-  },
-  "postUrl": "https://x.com/anxuanng/status/2110453070236922090",
-  "createdAt": "2026-10-14T19:29:56.000Z",
-  "durationMs": 30000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2110453070236922090/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2110453070236922090/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2110453070236922090"
- },
- {
   "id": "2110460775722852744",
   "title": "Airport ramp strategy game in Three.js",
   "title_zh": "基于Three.js的机场机坪策略游戏",
@@ -4528,25 +4456,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2113339047967920186"
  },
  {
-  "id": "2113353404470964375",
-  "title": "Home network device management with Claude Code",
-  "title_zh": "通过Claude Code管理家庭网络设备",
-  "category": "ui-demo",
-  "author": {
-   "handle": "0xCodila",
-   "name": "codila"
-  },
-  "postUrl": "https://x.com/0xCodila/status/2113353404470964375",
-  "createdAt": "2026-10-22T19:34:50.000Z",
-  "durationMs": 19040,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2113353404470964375/video.mp4",
-  "promptShared": true,
-  "promptText": "F*ck YES... Claude Opus 5.5 just reverse-engineered my home\n\none prompt found every device on my Wi-Fi - now one chat runs them all\n\ntry with yours, here's step by step guide:\n\nstep 1 → copy prompt below and paste it into Claude Code on a computer on your home Wi-Fi\n\nstep 2 → It scans your whole network and names everey device it finds, brand and model where it can\n\nstep 3 → for each one it tells you what's wrong and what it can fix or improve\n\nstep 4 → pick the devices to take over, it backs up each one first\n\nstep 5 → passwords go into your keychain with one command, never into the chat\n\nstep 6 + the result → say yes and Claude fixes your slow Wi-Fi, cuts ads and bloat on your TV, sets schedules on your AC and much more (every change has an undo)\n\nChange your life today. Then read article below on full reverse-engineering:",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2113353404470964375/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2113353404470964375"
- },
- {
   "id": "2113580735319658994",
   "title": "Detecting phone spyware with Claude Code",
   "title_zh": "使用Claude Code检测手机间谍软件",
@@ -5327,25 +5236,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2115878504067915826/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115878504067915826"
- },
- {
-  "id": "2115882221319958984",
-  "title": "Interactive 3D simulation of a V8 engine",
-  "title_zh": "V8发动机3D交互仿真模拟",
-  "category": "3d-scene",
-  "author": {
-   "handle": "elvar_official",
-   "name": "Elvar"
-  },
-  "postUrl": "https://x.com/elvar_official/status/2115882221319958984",
-  "createdAt": "2026-10-29T19:03:27.000Z",
-  "durationMs": 26000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2115882221319958984/video.mp4",
-  "promptShared": true,
-  "promptText": "Claude Opus 5.5 just built me a V8 I can stop mid-explosion.\n\nThe result is getting out of hand.\n\n> Every piston runs on the exact slider-crank math, so the rev counter, the valve chart and the pressure curve all read the same number.\n> The crank is cross-plane, journals 90° apart, firing 1-8-4-3-6-5-7-2.\n> At 700 rpm it plays at 1/20 speed: 210° of crank a second, slow enough to watch a single intake.\n> 101.6 mm bore, 89 mm stroke, 8 cylinders: 5.8 L.\n\nSame rule as every machine in the article: the model first, the drawing after.\n\nEvery prompt for builds like this is in the article below 👇",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2115882221319958984/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115882221319958984"
  },
  {
   "id": "2115891194383200515",
@@ -6883,25 +6773,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2122415600802627683"
  },
  {
-  "id": "2122682962647122403",
-  "title": "Endless papercraft world in Three.js",
-  "title_zh": "Three.js中的无尽折纸世界",
-  "category": "3d-scene",
-  "author": {
-   "handle": "xikhar",
-   "name": "Shikhar"
-  },
-  "postUrl": "https://x.com/xikhar/status/2122682962647122403",
-  "createdAt": "2026-11-17T13:27:10.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2122682962647122403/video.mp4",
-  "promptShared": true,
-  "promptText": "Papertrails: an endless papercraft world that pops up around you.\n\nBuilt with Fable 5.2 and Opus 5.5, runs in the browser with three.js\n\nFull prompt and workflow steps below.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2122682962647122403/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2122682962647122403"
- },
- {
   "id": "2122803967272866254",
   "title": "Airplane generation comparison across multiple models",
   "title_zh": "多模型生成飞机模型效果对比",
@@ -7282,5 +7153,134 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126041304421323256/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126041304421323256"
+ },
+ {
+  "id": "2126184852148138338",
+  "title": "A J-horror short film in Three.js",
+  "title_zh": "Three.js编写的日式恐怖短片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "teddyaisi",
+   "name": "Teddy"
+  },
+  "postUrl": "https://x.com/teddyaisi/status/2126184852148138338",
+  "createdAt": "2026-11-27T05:22:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126184852148138338"
+ },
+ {
+  "id": "2126281185588555807",
+  "title": "Video generated using Seedance and Opus",
+  "title_zh": "使用Seedance与Opus生成的视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Viniai_",
+   "name": "Vini"
+  },
+  "postUrl": "https://x.com/Viniai_/status/2126281185588555807",
+  "createdAt": "2026-11-27T11:45:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/seedance-2-5/2126281185588555807/video.mp4",
+  "promptShared": true,
+  "promptText": "This AI video is an Absolute Masterpiece🔥\n\nOpus 5.5 with Seedance 2.5 is unbelievablev\n\nPrompt below:",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/seedance-2-5/2126281185588555807/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126281185588555807"
+ },
+ {
+  "id": "2126385819086729300",
+  "title": "Anatomy animation of a lumbar spine with kinematics",
+  "title_zh": "带运动学特征的腰椎解剖动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "thegreatest_sv",
+   "name": "kiosa"
+  },
+  "postUrl": "https://x.com/thegreatest_sv/status/2126385819086729300",
+  "createdAt": "2026-11-27T18:41:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126385819086729300/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126385819086729300/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126385819086729300"
+ },
+ {
+  "id": "2126386684333834531",
+  "title": "Creating cartoons using Fable 5.2 and Opus 5.5",
+  "title_zh": "使用Fable 5.2和Opus 5.5制作卡通动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "eluchocha",
+   "name": "elucho"
+  },
+  "postUrl": "https://x.com/eluchocha/status/2126386684333834531",
+  "createdAt": "2026-11-27T18:44:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126386684333834531/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126386684333834531/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126386684333834531"
+ },
+ {
+  "id": "2126470165609222301",
+  "title": "Paper rails built with Opus 5.5 and Three.js",
+  "title_zh": "用Opus 5.5和Three.js制作的纸轨模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "xikhar",
+   "name": "Shikhar"
+  },
+  "postUrl": "https://x.com/xikhar/status/2126470165609222301",
+  "createdAt": "2026-11-28T00:16:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126470165609222301/video.mp4",
+  "promptShared": true,
+  "promptText": "The paper rails. Opus 5.5 + three.js\n\nAlso so happy to see many people use papercraft to build things.\n\ntry the skill: npx skills add xikhar/papercraft",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126470165609222301/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126470165609222301"
+ },
+ {
+  "id": "2126505611126849543",
+  "title": "Old school cartoon style animation in code",
+  "title_zh": "用代码绘制的复古卡通风格动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "wayofzorro",
+   "name": "Zorro"
+  },
+  "postUrl": "https://x.com/wayofzorro/status/2126505611126849543",
+  "createdAt": "2026-11-28T02:37:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126505611126849543/video.mp4",
+  "promptShared": true,
+  "promptText": "BRO.. I think this old-school cartoon style is about to blow up on YouTube shorts.\n\nLook at the details. A guy hears bad news, his jaw drops, his beard drops with it.. and the guy behind him quietly takes one step back. That's the kind of stuff I want people catching on the second watch.\n\nSo I put together a prompt for Opus 5.5 that takes a story and draws the whole thing in code. The characters, the backgrounds, even the little chips in the wall behind them. I built it with lower-end PCs and less powerful models in mind too.\n\nMy advice? Run the 10-second test first. You'll know pretty quick if that smirk looks smug or if your guy just needs to see a dentist 😂\n\nGiving you the full prompt for free as always. Save this one 👇\n\nTHE PROMPT\n\nI want you to turn my story into a vertical animated short that looks like somebody drew it by hand, inked it on cels and pulled it off an old cartoon reel. Draw the whole thing in code. No image generators, video generators, stock art or photos.\n\n1. Start by asking me four things\n\n- What's the story? I can give you a true event, a legend, a \"what if,\" or just a topic. If I only give you a topic, pitch me five specific story ideas to choose from.\n- How long are we going? Default to 60 to 90 seconds, with the option to make a 10-second test scene.\n- What are we doing for voice? I can upload a voiceover, record a script you write, or go captions only.\n- Am I uploading reference frames or a sound effects pack?\n\nYou decide the era, cast, locations and palette based on the story. If I give you references, study them at full size, then zoom in until you can see how the strokes taper, where the shadows break and what happens around the edges of the color.\n\n2. Give me a story people actually want to finish\n\nOpen with one short line, in present tense, right in the middle of the worst or strangest thing that happens. Then tell me who this person is, what they wanted, where things went sideways and what the twist changes. Finish with one line that lands.\n\nKeep the sentences short enough to say out loud. Aim for about 3.5 words per second with very little dead air. That gives you roughly 210 words for a minute. For a true story, check every factual claim and flag anything you couldn't confirm.\n\nGive me three title options built around a specific action or outcome. Use formats like \"He [did X] for [Y]\" or \"How [someone] [achieved an outcome].\"\n\n3. Make the cast recognizable before anybody says a word\n\nDesign an original cast and new sets for every story. Keep the drawing style consistent across videos. Leave characters from existing channels and reference images alone. Historical figures who have died can appear as caricatures. Exclude real living people.\n\nGive every character a silhouette I could pick out from across the room and one feature I'll remember. Maybe one guy is all jaw, another is tall and narrow with a nose that enters the shot before he does, and the shortest one has a single gold tooth. Give them oversized, uneven heads with the smaller features crowded toward the middle. Draw the leads in full detail. Use the same pen with fewer marks for extras.\n\nShow age and weight in the shape of the face. Draw the second chin, the stacked bags under the eyes, the folds running from nose to jowl. Let wrinkles follow the skull. Give the eyes hooded lids, lilac whites and a heavy lash line. Use solid black or pale shapes with barbed edges for facial hair.\n\nGive each lead at least five head drawings covering neutral, blink, anger, smugness or joy, and shock. Add grief or fear when the story calls for it. On shock, open the eyes into big lilac discs with pinprick pupils. On anger, drive the brows down, shrink the pupils and flare the nostrils.\n\nWhen someone opens their mouth, move the jaw, chin, jowls and beard together. Draw the lip rim, dark interior, tongue and both rows of individual teeth. Show the gums on a big grin and make sure the moustache clears it.\n\nDraw each hand separately, one lit and one sha…",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126505611126849543/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126505611126849543"
+ },
+ {
+  "id": "2126703160811020452",
+  "title": "Knee anatomy and kinematics animation using Claude",
+  "title_zh": "使用Claude制作的膝关节运动学动画",
+  "category": "data-viz",
+  "author": {
+   "handle": "thegreatest_sv",
+   "name": "kiosa"
+  },
+  "postUrl": "https://x.com/thegreatest_sv/status/2126703160811020452",
+  "createdAt": "2026-11-28T15:42:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126703160811020452/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126703160811020452/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126703160811020452"
  }
 ]
