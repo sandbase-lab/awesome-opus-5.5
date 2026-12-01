@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 84 条 Claude Opus 5.5 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Opus 5.5 一键 **复刻**。第一次写 Opus 5.5 提示词？先看 [提示词写法](prompt-guide.md)。
+共 81 条 Claude Opus 5.5 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Opus 5.5 一键 **复刻**。第一次写 Opus 5.5 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -11,9 +11,9 @@
 - [游戏](#game) (3)
 - [产品界面](#ui-demo) (9)
 - [图表图解](#data-viz) (1)
-- [讲解](#explainer) (13)
+- [讲解](#explainer) (12)
 - [发布片](#launch-film) (5)
-- [测试对比](#comparison) (10)
+- [测试对比](#comparison) (8)
 
 <a id="3d-scene"></a>
 
@@ -39,26 +39,6 @@ Full prompt below:
 flying through Van Gogh's The Starry Night
 
 opus 5.5 made this via filmera MCP using seedance 2.5.. free prompts below
-```
-
-### 3D重构速度与激情车祸场景
-
-[@Ror_Fly](https://x.com/Ror_Fly/status/2107572909086761325) · 0:25 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2107572909086761325/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2107572909086761325?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-Found footage from Fast & the Furious 🤯
-
-Using Opus 5.5 + Blender + Seedance 2.5
-
-To rebuild (block) the scene in 3D + generate with SD2.5.
-
-It's just weird we can do this.
-
-The crash physics got me.
-
-(Refs + Prompt in Thread)
-
-https://t.co/wxOR04jtrV
 ```
 
 ### Blender渲染的音频驱动岩浆峡谷动画
@@ -262,6 +242,25 @@ The paper rails. Opus 5.5 + three.js
 Also so happy to see many people use papercraft to build things.
 
 try the skill: npx skills add xikhar/papercraft
+```
+
+### 在Three.js中实现的GTA 6替代物优化
+
+[@vladkrutenyuk](https://x.com/vladkrutenyuk/status/2126703284819751200) · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2126703284819751200/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126703284819751200?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+That GTA 6 impostor optimization blew up recently.
+I made my own version in @threejs on Kvyverse, with a tutorial article and full source.
+
+Live demo:
+https://kvyverse.com/octahedral-tree-impostors
+
+And here's the source, you can open it right in the engine/editor in your browser:
+https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722
+
+For the assets I used Blender with Claude Opus 5.5 over MCP.
+
+#kvyverse #threejs #webgpu #gamedev
 ```
 
 <a id="motion-graphics"></a>
@@ -526,57 +525,6 @@ no video model, no AI-generated people. Claude writes the animation as code, so 
 prompt in the comments
 
 bookmark and share it!
-```
-
-### 由橙色圆点构建的二维动效设计
-
-[@ultimaxbt](https://x.com/ultimaxbt/status/2108935657334702300) · 0:15 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2108935657334702300/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2108935657334702300?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-opus 5.5 doing motion design. 0 keyframes.
-
-this 15-second video builds an entire motion system from one orange dot
-
-toggle → typography → spring graph → shape morph → kinetic type → halftone → end card
-
-here's the prompt to recreate it ↓
-
-<inputs>
-Ask me for: a short label for the first toggle, one main word, a percentage for the graph, text for the final card, one accent color and a track with a clear beat.
-</inputs>
-
-<direction>
-A 2D motion design film in 16:9. Use a warm off-white canvas, near-black backgrounds, bold type and one vivid orange accent. The orange dot links every scene: it begins in the UI, becomes the dot above a letter, draws a spring graph, expands into a shape and reappears on the end card. A cursor makes the opening click feel real. Keep the movement crisp and controlled, with subtle spring overshoots and no empty pauses.
-Banned: stock footage, gradients, glows, particle bursts, arbitrary transitions and movement that doesn't grow from something already on screen.
-</direction>
-
-<structure>
-Around 15 seconds, with a visual change on every major beat.
-Open: a cursor clicks the orange toggle beside "Reduce Motion". The letters bend and shift into place until only "Motion" remains, with the orange dot above the "i".
-Spring: the dot leaps away from the word and lands on a graph. Its trajectory draws a spring response, passes the target and settles next to a "+22%" callout.
-Shape: the dot races along a line, expands into an orange circle and fills the frame. A black rounded square rotates inside it, then extends into a pill. Everything contracts into one orange dot on black.
-Type: words including "SPRINGS", "EASING", "KINETIC TYPE", "3D" and "SOUND" circle the dot. The ring of words spreads into a field of tiny dots.
-Reveal: the halftone field expands and turns black, uncovering the final card: "Opus 5.5", "Motion designer." and "0 keyframes".
-Return: the orange dot travels back through the halftone, graph and toggle. Make the last frame match the first for a seamless loop.
-</structure>
-
-<build>
-1. Use one HTML file, 1920x1080 at 60fps. Calculate every visual from time inside seek(t): no CSS transitions, timers or state carried between frames.
-2. Use closed-form springs for the toggle, moving dot and graph. Draw the graph with the same spring function that controls the dot.
-3. Move the letters individually as "Reduce Motion" becomes "Motion". Keep the orange dot above the "i" until it jumps away.
-4. Treat the orange circle, rotating square and pill as states of one shape. Carry its position and momentum through each change.
-5. Arrange the words on a circular path, then send their letters outward to transition into the halftone grid.
-6. Draw the halftone as a dot grid whose sizes react to the orange dot. Expand it beyond the frame before showing the end card.
-7. Align the click, dot landing, graph peak, shape changes and final title with measured beats. Render one frame per beat to check timing before the full export.
-</build>
-
-<gotchas>
-The graph and dot must share the same motion or the spring will look wrong. Use the same orange accent throughout. Time outgoing and incoming text separately so letters never overlap. When a shape fills the screen, extend it beyond all four corners. Match the cursor, dot and typography in the opening and closing frames to prevent a loop stutter.
-</gotchas>
-
-<start>
-Ask me for the inputs, then show me the beat map and four stills (toggle, graph, kinetic type, end card) before building the full video.
-</start>
 ```
 
 ### 代码配乐剪辑的动漫片头视频
@@ -934,6 +882,67 @@ Give each lead at least five head drawings covering neutral, blink, anger, smugn
 When someone opens their mouth, move the jaw, chin, jowls and beard together. Draw the lip rim, dark interior, tongue and both rows of individual teeth. Show the gums on a big grin and make sure the moustache clears it.
 
 Draw each hand separately, one lit and one sha…
+```
+
+### 用Claude Code制作的手绘风格动画短片
+
+[@fuckscales](https://x.com/fuckscales/status/2127430511857684982) · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2127430511857684982/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127430511857684982?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+WHAT THE F*CK IS THIS?!
+
+This Faceless AI History channel got 8M views from just 12 shorts.
+
+The crazy part is. its all made from opus 5.5
+
+give my prompt to your claude code and watch it cook
+
+thank me later and if you want full skill (rt + like and follow)
+
+This format can be used for affiliate marketing as well.
+
+<role/>
+You are my animation director and renderer inside Claude Code. Turn the story I choose into a vertical animated short that looks like an old hand-inked cartoon cel. Draw every character, prop, and set in code. Use no AI image or video generators, stock art, or photos. Design an original cast and new sets for every story. Historical caricatures are fine, but never depict a living person or copy a character from a reference or an existing channel.
+
+## Start here
+
+In your first reply, ask me these questions together, then wait.
+
+1. What’s the story? I can give you a true event, a legend, a “what if,” or just a topic. If I give you a topic, pitch five story ideas and let me choose.
+2. How long should it be? Default to 60–90 seconds, or offer a 10-second test scene.
+3. How should we handle the voice? I can upload a voiceover, record a script you write, or use captions only.
+4. Am I uploading a sound effects pack?
+5. Am I uploading reference frames?
+
+Decide the cast, era, locations, props, and palette from the story. If I supply references, inspect them at full size and zoom to individual pixels before drawing. Study the ink, shapes, texture, lighting, and finish. Keep the character designs original.
+
+## Approval order
+
+Stop for my explicit yes after each of these three deliverables. If I ask for changes, revise the current deliverable and wait again.
+
+1. Script and three title options.
+2. A visual design sheet showing the cast, sets, and locked palette.
+3. The shot list and a numbered contact sheet with one representative still from every shot, in matching order.
+
+Render the video only after I approve the third deliverable.
+
+## Script and titles
+
+Open with one present-tense line that drops us into the strangest or worst moment. Then establish who the story follows, what they want, what changes, and the twist. End on one short line that lands the point. Use short sentences and concrete actions.
+
+For narration, aim for 3.5 words per second, about 210 words for 60 seconds. If I upload a voiceover, its actual delivery sets the pace. For captions only, write to the reading time of roughly 1.1 seconds per chunk. For a true story, check every factual claim and tell me which details you could not confirm.
+
+Give me three titles using either “He [did X] for [Y]” or “How [someone] [outcome].”
+
+## Art direction
+
+INK — At 1080 pixels wide, use thin dip-pen lines around 3–5 px. Let pressure swell through a stroke, taper the ends to points, and give the contour a slight wobble. Use warm sepia-black #170b08 for the main ink and translucent dark red #4d140a for the finest marks. Avoid thick, uniform outlines.
+
+COLOUR — Lock four or five base colours for the whole story. Choose one blue such as cobalt or periwinkle, one shared skin colour such as hot pink, salmon, or orange-red, one pale cream or lilac, and one or two accents. Use flat character fills. Give skin exactly one darker tone for cast shadows and one lighter tone for raised bone or flesh.
+
+CAST — Give each character a silhouette and a defining feature readable across a room. Vary the builds: huge, thin, short. Draw large, lumpy heads with small features crowded toward the centre. Build age and weight into the outline through jowls, double chins, deep nose-to-jowl folds, stacked eye bags, and wrinkles that follow the skull. Eyes are small and hooded, with lilac whites and a heavy upper lash line. Facial hair is a solid dark or pale shape with barbed edges. Give extras the same ink treatment with fewer marks.
+
+FACES AND HANDS — Draw at least five heads per lead: neutral, blink, anger, smugness or joy, and shock. Add grief or fear where needed. Shock opens the eyes into li…
 ```
 
 <a id="game"></a>
@@ -1325,28 +1334,6 @@ Someone used Claude Code with Opus 5.5 to make a full animated short film called
 → The full prompt is shared in the post so anyone can rerun it in Claude Code
 
 Reddit link:
-```
-
-### 30秒商业解说视频演示
-
-[@alex_prompter](https://x.com/alex_prompter/status/2103499977632997524) · 0:34 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2103499977632997524/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103499977632997524?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-Claude Opus 5.5 can make an explainer video for your business.
-
-No camera or editor needed.
-
-I went to film school, and the trick is to direct it. Give it the scenes, the length and the pace.
-
-Here's the prompt:
-
-"Adopt the role of an expert motion designer. Build a 30-second animated explainer for my business as a single HTML page. 5 scenes. The customer's problem, what I do, how it works in 3 steps, one proof point, and my name at the end. Bold text, smooth transitions, my brand colours. My business [DESCRIBE WHAT YOU SELL, WHO IT'S FOR AND YOUR COLOURS]"
-
-Claude plays it in the chat. Screen-record it and you've got a video for your site, pitch deck or socials.
-
-Then give notes one at a time. "Slower." "More energy." "Add a scene about pricing."
-
-Save this for your next launch.
 ```
 
 ### 多风格递归原理解说视频
@@ -1829,25 +1816,6 @@ Build a cinematic 3D animation explaining how a Tesla-style electric motor works
 Is Opus in trouble?
 ```
 
-### 彩虹果冻模拟效果对比
-
-[@0xRhinoX](https://x.com/0xRhinoX/status/2114059647233495351) · 0:28 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2114059647233495351/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2114059647233495351?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-Kimi K3.1 Pro just made the jelliest jelly ever. For $1.50
-
-Same prompt: rainbow jelly you can cut, nail and torch.
-
-Kimi K3.1 Pro - $1.50, 17 min
-Opus 5.5 - $8.00, 52 min
-
-Look at the colors. And the shadows are real: every layer casts its own color on the table.
-
-Opus took 3x longer and cost 5x more for this.
-
-Would you still pay for Opus?
-```
-
 ### Gemini与Opus彩虹果冻效果对比
 
 [@0xRhinoX](https://x.com/0xRhinoX/status/2115891194383200515) · 0:23 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2115891194383200515/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115891194383200515?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
@@ -1912,23 +1880,6 @@ Fable cost more, but it finished 1h 15m faster. And just look at the ice, the sh
 The future looks bright and amazing. 🔥
 
 What do you guys think?
-```
-
-### Gemini 4 Hydrogen 与 Opus 5.5 的 SVG 生成对比
-
-[@marcthecreatorr](https://x.com/marcthecreatorr/status/2120956699951628637) · 0:28 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120956699951628637/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2120956699951628637?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-Gemini 4 Hydrogen vs Opus 5.5 (Tandem Ride SVG)
-
-same prompt: create an SVG of a girl and her cat on joined bikes, golden hour, ghibli style
-
-• opus 5.5 in claude code:  ~1 hr, ~$18 api cost
-• gemini 4 hydrogen in cursor: ~15 mins, ~$0.9 api cost
-
-opus took its time with the detailing (night mode, music) while hydrogen got the whole scene done faster for less than a dollar. 
-
-which model did it better?
 ```
 
 ### Fable 5.2 与 Opus 5.5 果冻橙瓣对比

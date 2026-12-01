@@ -928,24 +928,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103393323520299428"
  },
  {
-  "id": "2103437168731636090",
-  "title": "Splatoon style game gameplay demo",
-  "title_zh": "斯普拉遁风格游戏试玩演示",
-  "category": "game",
-  "author": {
-   "handle": "k2sbhai",
-   "name": "K2S"
-  },
-  "postUrl": "https://x.com/k2sbhai/status/2103437168731636090",
-  "createdAt": "2026-09-25T10:51:15.000Z",
-  "durationMs": 114966,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103437168731636090/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103437168731636090/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103437168731636090"
- },
- {
   "id": "2103449416325890146",
   "title": "A dynamic fifteen second motion graphics showreel",
   "title_zh": "15秒动态图形设计师作品集展示",
@@ -1073,25 +1055,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103495232637882858/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103495232637882858"
- },
- {
-  "id": "2103499977632997524",
-  "title": "A 30-second business explainer video",
-  "title_zh": "30秒商业解说视频演示",
-  "category": "explainer",
-  "author": {
-   "handle": "alex_prompter",
-   "name": "Alex Prompter"
-  },
-  "postUrl": "https://x.com/alex_prompter/status/2103499977632997524",
-  "createdAt": "2026-09-25T15:00:50.000Z",
-  "durationMs": 34500,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103499977632997524/video.mp4",
-  "promptShared": true,
-  "promptText": "Claude Opus 5.5 can make an explainer video for your business.\n\nNo camera or editor needed.\n\nI went to film school, and the trick is to direct it. Give it the scenes, the length and the pace.\n\nHere's the prompt:\n\n\"Adopt the role of an expert motion designer. Build a 30-second animated explainer for my business as a single HTML page. 5 scenes. The customer's problem, what I do, how it works in 3 steps, one proof point, and my name at the end. Bold text, smooth transitions, my brand colours. My business [DESCRIBE WHAT YOU SELL, WHO IT'S FOR AND YOUR COLOURS]\"\n\nClaude plays it in the chat. Screen-record it and you've got a video for your site, pitch deck or socials.\n\nThen give notes one at a time. \"Slower.\" \"More energy.\" \"Add a scene about pricing.\"\n\nSave this for your next launch.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103499977632997524/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103499977632997524"
  },
  {
   "id": "2103505435802341449",
@@ -2022,24 +1985,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2105216139647127750"
  },
  {
-  "id": "2105250266392224097",
-  "title": "Interactive Chinese ink wash shrimps in WebGL",
-  "title_zh": "WebGL实现的交互式齐白石水墨虾着色器",
-  "category": "3d-scene",
-  "author": {
-   "handle": "jshguo",
-   "name": "Joshua Guo"
-  },
-  "postUrl": "https://x.com/jshguo/status/2105250266392224097",
-  "createdAt": "2026-09-30T10:55:51.000Z",
-  "durationMs": 10433,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2105250266392224097/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2105250266392224097/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2105250266392224097"
- },
- {
   "id": "2105270766996701686",
   "title": "A motion design video created with code",
   "title_zh": "纯代码生成的动态设计视频",
@@ -2495,25 +2440,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2107516529608700383"
  },
  {
-  "id": "2107572909086761325",
-  "title": "Fast and the Furious scene rebuild in 3D",
-  "title_zh": "3D重构速度与激情车祸场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "Ror_Fly",
-   "name": "Rory Flynn"
-  },
-  "postUrl": "https://x.com/Ror_Fly/status/2107572909086761325",
-  "createdAt": "2026-10-06T20:45:12.000Z",
-  "durationMs": 25092,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2107572909086761325/video.mp4",
-  "promptShared": true,
-  "promptText": "Found footage from Fast & the Furious 🤯\n\nUsing Opus 5.5 + Blender + Seedance 2.5\n\nTo rebuild (block) the scene in 3D + generate with SD2.5.\n\nIt's just weird we can do this.\n\nThe crash physics got me.\n\n(Refs + Prompt in Thread)\n\nhttps://t.co/wxOR04jtrV",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2107572909086761325/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2107572909086761325"
- },
- {
   "id": "2107686101729055121",
   "title": "Motion design harness comparison test",
   "title_zh": "动态设计框架辅助前后的效果对比",
@@ -2875,25 +2801,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108931642542698801/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2108931642542698801"
- },
- {
-  "id": "2108935657334702300",
-  "title": "A 2D motion design film with orange dot",
-  "title_zh": "由橙色圆点构建的二维动效设计",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "ultimaxbt",
-   "name": "ultima"
-  },
-  "postUrl": "https://x.com/ultimaxbt/status/2108935657334702300",
-  "createdAt": "2026-10-10T15:00:17.000Z",
-  "durationMs": 14699,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108935657334702300/video.mp4",
-  "promptShared": true,
-  "promptText": "opus 5.5 doing motion design. 0 keyframes.\n\nthis 15-second video builds an entire motion system from one orange dot\n\ntoggle → typography → spring graph → shape morph → kinetic type → halftone → end card\n\nhere's the prompt to recreate it ↓\n\n<inputs>\nAsk me for: a short label for the first toggle, one main word, a percentage for the graph, text for the final card, one accent color and a track with a clear beat.\n</inputs>\n\n<direction>\nA 2D motion design film in 16:9. Use a warm off-white canvas, near-black backgrounds, bold type and one vivid orange accent. The orange dot links every scene: it begins in the UI, becomes the dot above a letter, draws a spring graph, expands into a shape and reappears on the end card. A cursor makes the opening click feel real. Keep the movement crisp and controlled, with subtle spring overshoots and no empty pauses.\nBanned: stock footage, gradients, glows, particle bursts, arbitrary transitions and movement that doesn't grow from something already on screen.\n</direction>\n\n<structure>\nAround 15 seconds, with a visual change on every major beat.\nOpen: a cursor clicks the orange toggle beside \"Reduce Motion\". The letters bend and shift into place until only \"Motion\" remains, with the orange dot above the \"i\".\nSpring: the dot leaps away from the word and lands on a graph. Its trajectory draws a spring response, passes the target and settles next to a \"+22%\" callout.\nShape: the dot races along a line, expands into an orange circle and fills the frame. A black rounded square rotates inside it, then extends into a pill. Everything contracts into one orange dot on black.\nType: words including \"SPRINGS\", \"EASING\", \"KINETIC TYPE\", \"3D\" and \"SOUND\" circle the dot. The ring of words spreads into a field of tiny dots.\nReveal: the halftone field expands and turns black, uncovering the final card: \"Opus 5.5\", \"Motion designer.\" and \"0 keyframes\".\nReturn: the orange dot travels back through the halftone, graph and toggle. Make the last frame match the first for a seamless loop.\n</structure>\n\n<build>\n1. Use one HTML file, 1920x1080 at 60fps. Calculate every visual from time inside seek(t): no CSS transitions, timers or state carried between frames.\n2. Use closed-form springs for the toggle, moving dot and graph. Draw the graph with the same spring function that controls the dot.\n3. Move the letters individually as \"Reduce Motion\" becomes \"Motion\". Keep the orange dot above the \"i\" until it jumps away.\n4. Treat the orange circle, rotating square and pill as states of one shape. Carry its position and momentum through each change.\n5. Arrange the words on a circular path, then send their letters outward to transition into the halftone grid.\n6. Draw the halftone as a dot grid whose sizes react to the orange dot. Expand it beyond the frame before showing the end card.\n7. Align the click, dot landing, graph peak, shape changes and final title with measured beats. Render one frame per beat to check timing before the full export.\n</build>\n\n<gotchas>\nThe graph and dot must share the same motion or the spring will look wrong. Use the same orange accent throughout. Time outgoing and incoming text separately so letters never overlap. When a shape fills the screen, extend it beyond all four corners. Match the cursor, dot and typography in the opening and closing frames to prevent a loop stutter.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me the beat map and four stills (toggle, graph, kinetic type, end card) before building the full video.\n</start>",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2108935657334702300/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2108935657334702300"
  },
  {
   "id": "2108949263187079574",
@@ -4691,25 +4598,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114039309305327716/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2114039309305327716"
- },
- {
-  "id": "2114059647233495351",
-  "title": "Rainbow jelly simulation comparison",
-  "title_zh": "彩虹果冻模拟效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "0xRhinoX",
-   "name": "Rhino"
-  },
-  "postUrl": "https://x.com/0xRhinoX/status/2114059647233495351",
-  "createdAt": "2026-10-24T18:21:11.000Z",
-  "durationMs": 27733,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114059647233495351/video.mp4",
-  "promptShared": true,
-  "promptText": "Kimi K3.1 Pro just made the jelliest jelly ever. For $1.50\n\nSame prompt: rainbow jelly you can cut, nail and torch.\n\nKimi K3.1 Pro - $1.50, 17 min\nOpus 5.5 - $8.00, 52 min\n\nLook at the colors. And the shadows are real: every layer casts its own color on the table.\n\nOpus took 3x longer and cost 5x more for this.\n\nWould you still pay for Opus?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114059647233495351/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2114059647233495351"
  },
  {
   "id": "2114061218352615609",
@@ -6517,43 +6405,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2120429993755099515"
  },
  {
-  "id": "2120451008211952084",
-  "title": "AI camera object tracking device demo",
-  "title_zh": "AI摄像头目标追踪设备演示",
-  "category": "ui-demo",
-  "author": {
-   "handle": "cabbitar",
-   "name": "cabbit"
-  },
-  "postUrl": "https://x.com/cabbitar/status/2120451008211952084",
-  "createdAt": "2026-11-11T09:38:11.000Z",
-  "durationMs": 14600,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2120451008211952084/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2120451008211952084/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2120451008211952084"
- },
- {
-  "id": "2120956699951628637",
-  "title": "Gemini 4 Hydrogen vs Opus 5.5 SVG",
-  "title_zh": "Gemini 4 Hydrogen 与 Opus 5.5 的 SVG 生成对比",
-  "category": "comparison",
-  "author": {
-   "handle": "marcthecreatorr",
-   "name": "Marcel"
-  },
-  "postUrl": "https://x.com/marcthecreatorr/status/2120956699951628637",
-  "createdAt": "2026-11-12T19:07:37.000Z",
-  "durationMs": 27584,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120956699951628637/video.mp4",
-  "promptShared": true,
-  "promptText": "Gemini 4 Hydrogen vs Opus 5.5 (Tandem Ride SVG)\n\nsame prompt: create an SVG of a girl and her cat on joined bikes, golden hour, ghibli style\n\n• opus 5.5 in claude code:  ~1 hr, ~$18 api cost\n• gemini 4 hydrogen in cursor: ~15 mins, ~$0.9 api cost\n\nopus took its time with the detailing (night mode, music) while hydrogen got the whole scene done faster for less than a dollar. \n\nwhich model did it better?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120956699951628637/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2120956699951628637"
- },
- {
   "id": "2121242111538536900",
   "title": "Unity farming game built with Claude Opus 5.5",
   "title_zh": "使用 Claude Opus 5.5 构建的 Unity 农场游戏",
@@ -7028,24 +6879,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2125301257439170740"
  },
  {
-  "id": "2125563003462615488",
-  "title": "Chinese sailing ships scene comparison",
-  "title_zh": "中国帆船场景生成效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "N1njaCodex",
-   "name": "NinjaCodex"
-  },
-  "postUrl": "https://x.com/N1njaCodex/status/2125563003462615488",
-  "createdAt": "2026-11-25T12:11:25.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2125563003462615488/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2125563003462615488/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2125563003462615488"
- },
- {
   "id": "2125609960952242194",
   "title": "A stylish showreel generated by Opus Next",
   "title_zh": "Opus Next生成的时尚展示短片",
@@ -7282,5 +7115,169 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126703160811020452/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126703160811020452"
+ },
+ {
+  "id": "2126703284819751200",
+  "title": "GTA 6 impostor optimization in Three.js",
+  "title_zh": "在Three.js中实现的GTA 6替代物优化",
+  "category": "3d-scene",
+  "author": {
+   "handle": "vladkrutenyuk",
+   "name": "Vladislav Kruteniuk"
+  },
+  "postUrl": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+  "createdAt": "2026-11-28T15:42:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126703284819751200/video.mp4",
+  "promptShared": true,
+  "promptText": "That GTA 6 impostor optimization blew up recently.\nI made my own version in @threejs on Kvyverse, with a tutorial article and full source.\n\nLive demo:\nhttps://kvyverse.com/octahedral-tree-impostors\n\nAnd here's the source, you can open it right in the engine/editor in your browser:\nhttps://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722\n\nFor the assets I used Blender with Claude Opus 5.5 over MCP.\n\n#kvyverse #threejs #webgpu #gamedev",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126703284819751200/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126703284819751200"
+ },
+ {
+  "id": "2126797559599710624",
+  "title": "Making of a multiplane animation in Three.js",
+  "title_zh": "Three.js 多层动画的制作幕后",
+  "category": "3d-scene",
+  "author": {
+   "handle": "hii_studio_jp",
+   "name": "Hii Studio | AI × 個人開発"
+  },
+  "postUrl": "https://x.com/hii_studio_jp/status/2126797559599710624",
+  "createdAt": "2026-11-28T21:57:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126797559599710624/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2126797559599710624/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2126797559599710624"
+ },
+ {
+  "id": "2127029072429830199",
+  "title": "Visual scene created with Three.js code",
+  "title_zh": "使用 Three.js 代码制作的视觉场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "yoshi_visuals",
+   "name": "Yoshi / よっしぃ"
+  },
+  "postUrl": "https://x.com/yoshi_visuals/status/2127029072429830199",
+  "createdAt": "2026-11-29T13:17:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127029072429830199/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127029072429830199/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127029072429830199"
+ },
+ {
+  "id": "2127031529847095450",
+  "title": "Anatomical mechanics of a moving finger",
+  "title_zh": "人类手指的内部解剖与运动机制",
+  "category": "explainer",
+  "author": {
+   "handle": "thegreatest_sv",
+   "name": "kiosa"
+  },
+  "postUrl": "https://x.com/thegreatest_sv/status/2127031529847095450",
+  "createdAt": "2026-11-29T13:26:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127031529847095450/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127031529847095450/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127031529847095450"
+ },
+ {
+  "id": "2127077001861406746",
+  "title": "A horror short generated with Three.js",
+  "title_zh": "基于 Three.js 代码生成的恐怖短片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Aygramm_",
+   "name": "Ayomide Adeji"
+  },
+  "postUrl": "https://x.com/Aygramm_/status/2127077001861406746",
+  "createdAt": "2026-11-29T16:27:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127077001861406746/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127077001861406746/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127077001861406746"
+ },
+ {
+  "id": "2127430511857684982",
+  "title": "Hand-inked animated short created with Claude Code",
+  "title_zh": "用Claude Code制作的手绘风格动画短片",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "fuckscales",
+   "name": "F*ck Scales"
+  },
+  "postUrl": "https://x.com/fuckscales/status/2127430511857684982",
+  "createdAt": "2026-11-30T15:52:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127430511857684982/video.mp4",
+  "promptShared": true,
+  "promptText": "WHAT THE F*CK IS THIS?!\n\nThis Faceless AI History channel got 8M views from just 12 shorts.\n\nThe crazy part is. its all made from opus 5.5\n\ngive my prompt to your claude code and watch it cook\n\nthank me later and if you want full skill (rt + like and follow)\n\nThis format can be used for affiliate marketing as well.\n\n<role/>\nYou are my animation director and renderer inside Claude Code. Turn the story I choose into a vertical animated short that looks like an old hand-inked cartoon cel. Draw every character, prop, and set in code. Use no AI image or video generators, stock art, or photos. Design an original cast and new sets for every story. Historical caricatures are fine, but never depict a living person or copy a character from a reference or an existing channel.\n\n## Start here\n\nIn your first reply, ask me these questions together, then wait.\n\n1. What’s the story? I can give you a true event, a legend, a “what if,” or just a topic. If I give you a topic, pitch five story ideas and let me choose.\n2. How long should it be? Default to 60–90 seconds, or offer a 10-second test scene.\n3. How should we handle the voice? I can upload a voiceover, record a script you write, or use captions only.\n4. Am I uploading a sound effects pack?\n5. Am I uploading reference frames?\n\nDecide the cast, era, locations, props, and palette from the story. If I supply references, inspect them at full size and zoom to individual pixels before drawing. Study the ink, shapes, texture, lighting, and finish. Keep the character designs original.\n\n## Approval order\n\nStop for my explicit yes after each of these three deliverables. If I ask for changes, revise the current deliverable and wait again.\n\n1. Script and three title options.\n2. A visual design sheet showing the cast, sets, and locked palette.\n3. The shot list and a numbered contact sheet with one representative still from every shot, in matching order.\n\nRender the video only after I approve the third deliverable.\n\n## Script and titles\n\nOpen with one present-tense line that drops us into the strangest or worst moment. Then establish who the story follows, what they want, what changes, and the twist. End on one short line that lands the point. Use short sentences and concrete actions.\n\nFor narration, aim for 3.5 words per second, about 210 words for 60 seconds. If I upload a voiceover, its actual delivery sets the pace. For captions only, write to the reading time of roughly 1.1 seconds per chunk. For a true story, check every factual claim and tell me which details you could not confirm.\n\nGive me three titles using either “He [did X] for [Y]” or “How [someone] [outcome].”\n\n## Art direction\n\nINK — At 1080 pixels wide, use thin dip-pen lines around 3–5 px. Let pressure swell through a stroke, taper the ends to points, and give the contour a slight wobble. Use warm sepia-black #170b08 for the main ink and translucent dark red #4d140a for the finest marks. Avoid thick, uniform outlines.\n\nCOLOUR — Lock four or five base colours for the whole story. Choose one blue such as cobalt or periwinkle, one shared skin colour such as hot pink, salmon, or orange-red, one pale cream or lilac, and one or two accents. Use flat character fills. Give skin exactly one darker tone for cast shadows and one lighter tone for raised bone or flesh.\n\nCAST — Give each character a silhouette and a defining feature readable across a room. Vary the builds: huge, thin, short. Draw large, lumpy heads with small features crowded toward the centre. Build age and weight into the outline through jowls, double chins, deep nose-to-jowl folds, stacked eye bags, and wrinkles that follow the skull. Eyes are small and hooded, with lilac whites and a heavy upper lash line. Facial hair is a solid dark or pale shape with barbed edges. Give extras the same ink treatment with fewer marks.\n\nFACES AND HANDS — Draw at least five heads per lead: neutral, blink, anger, smugness or joy, and shock. Add grief or fear where needed. Shock opens the eyes into li…",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127430511857684982/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127430511857684982"
+ },
+ {
+  "id": "2127432595998904636",
+  "title": "A launch video created with Opus 5.5",
+  "title_zh": "使用Opus 5.5制作的产品发布视频",
+  "category": "launch-film",
+  "author": {
+   "handle": "Varcyyyy",
+   "name": "Varchasva"
+  },
+  "postUrl": "https://x.com/Varcyyyy/status/2127432595998904636",
+  "createdAt": "2026-11-30T16:00:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127432595998904636/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127432595998904636/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127432595998904636"
+ },
+ {
+  "id": "2127435702652588131",
+  "title": "Comparing 3D character modeling in Claude and Gemini",
+  "title_zh": "Claude与Gemini的3D角色建模对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Lumitri_x",
+   "name": "Lumitrix"
+  },
+  "postUrl": "https://x.com/Lumitri_x/status/2127435702652588131",
+  "createdAt": "2026-11-30T16:12:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127435702652588131/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127435702652588131/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127435702652588131"
+ },
+ {
+  "id": "2127448186683793494",
+  "title": "Landing page generation comparison between DeepSeek and Claude",
+  "title_zh": "DeepSeek 与 Claude 生成落地页的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "nebiustf",
+   "name": "Nebius Token Factory"
+  },
+  "postUrl": "https://x.com/nebiustf/status/2127448186683793494",
+  "createdAt": "2026-11-30T17:02:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127448186683793494/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127448186683793494/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127448186683793494"
  }
 ]
