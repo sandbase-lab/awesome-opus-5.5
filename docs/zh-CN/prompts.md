@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 81 条 Claude Opus 5.5 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Opus 5.5 一键 **复刻**。第一次写 Opus 5.5 提示词？先看 [提示词写法](prompt-guide.md)。
+共 82 条 Claude Opus 5.5 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Opus 5.5 一键 **复刻**。第一次写 Opus 5.5 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -13,7 +13,7 @@
 - [图表图解](#data-viz) (1)
 - [讲解](#explainer) (12)
 - [发布片](#launch-film) (5)
-- [测试对比](#comparison) (8)
+- [测试对比](#comparison) (9)
 
 <a id="3d-scene"></a>
 
@@ -1892,4 +1892,28 @@ The more expensive model should do better. Right? 👀
 Fable 5.2 vs Opus 5.5. Same prompt: make a jelly orange slice
 
 If you hid the names and prices, which result would you pick?
+```
+
+### 对比 Ergo 与 Opus 构建的塔防游戏
+
+[@evanpark99](https://x.com/evanpark99/status/2127963830340698481) · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2127963830340698481/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127963830340698481?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+Amazon's CEO says Ergo is 3.5x faster than Claude Opus 5.5 at about 1/10 the cost. I tested it 👇 
+
+Amazon Ergo
+Cost: $0.19
+Time: 62s
+
+Claude Opus 5.5
+Cost: $1.25
+Time: 8m 23s
+
+Same prompt for both: build a tower defense game in one HTML file. Then I played them.
+
+Ergo's is a little plainer, but it's pretty much everything you'd want from a first version. Towers, waves and upgrades all work, and it plays well start to finish.
+
+Claude's looks better, with flashier wave animations, upgraded tower designs and target settings for each tower. But it has a game-breaking bug: placing a tower hides the controls.
+
+Bottom line: for a first build, I'd pick Ergo. Its game worked first time, about 8x faster and almost 7x cheaper than Opus. It's one run, but it's a promising first test for Ergo! I'm looking forward to testing it on some harder stuff.
 ```

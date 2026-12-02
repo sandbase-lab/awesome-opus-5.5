@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-81 Claude Opus 5.5 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Opus 5.5 on SandBase Lab. New to prompting Opus 5.5? Start with the [prompt guide](prompt-guide.md).
+82 Claude Opus 5.5 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Opus 5.5 on SandBase Lab. New to prompting Opus 5.5? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -13,7 +13,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (12)
 - [Launch films](#launch-film) (5)
-- [Tests & comparisons](#comparison) (8)
+- [Tests & comparisons](#comparison) (9)
 
 <a id="3d-scene"></a>
 
@@ -1892,4 +1892,28 @@ The more expensive model should do better. Right? 👀
 Fable 5.2 vs Opus 5.5. Same prompt: make a jelly orange slice
 
 If you hid the names and prices, which result would you pick?
+```
+
+### Comparing tower defense games from Ergo and Opus
+
+[@evanpark99](https://x.com/evanpark99/status/2127963830340698481) · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2127963830340698481/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127963830340698481?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+Amazon's CEO says Ergo is 3.5x faster than Claude Opus 5.5 at about 1/10 the cost. I tested it 👇 
+
+Amazon Ergo
+Cost: $0.19
+Time: 62s
+
+Claude Opus 5.5
+Cost: $1.25
+Time: 8m 23s
+
+Same prompt for both: build a tower defense game in one HTML file. Then I played them.
+
+Ergo's is a little plainer, but it's pretty much everything you'd want from a first version. Towers, waves and upgrades all work, and it plays well start to finish.
+
+Claude's looks better, with flashier wave animations, upgraded tower designs and target settings for each tower. But it has a game-breaking bug: placing a tower hides the controls.
+
+Bottom line: for a first build, I'd pick Ergo. Its game worked first time, about 8x faster and almost 7x cheaper than Opus. It's one run, but it's a promising first test for Ergo! I'm looking forward to testing it on some harder stuff.
 ```

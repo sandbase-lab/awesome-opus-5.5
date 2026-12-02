@@ -2186,24 +2186,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2106535398990377126"
  },
  {
-  "id": "2106568339917324296",
-  "title": "Biological cell courseware built with Three.js",
-  "title_zh": "使用Three.js构建的生物细胞课件演示",
-  "category": "explainer",
-  "author": {
-   "handle": "akokoi1",
-   "name": "WY"
-  },
-  "postUrl": "https://x.com/akokoi1/status/2106568339917324296",
-  "createdAt": "2026-10-04T02:13:25.000Z",
-  "durationMs": 37025,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2106568339917324296/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2106568339917324296/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2106568339917324296"
- },
- {
   "id": "2106763583250108511",
   "title": "Interactive water physics with fish and blossoms",
   "title_zh": "包含游鱼与花瓣的交互式水体物理效果",
@@ -3453,24 +3435,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2110394800411185404/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2110394800411185404"
- },
- {
-  "id": "2110433923436052799",
-  "title": "Sonic running through Los Santos in GTA 5",
-  "title_zh": "索尼克穿越到 GTA 5 洛圣都",
-  "category": "game",
-  "author": {
-   "handle": "0xDeniAi",
-   "name": "Deni"
-  },
-  "postUrl": "https://x.com/0xDeniAi/status/2110433923436052799",
-  "createdAt": "2026-10-14T18:13:51.000Z",
-  "durationMs": 29200,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2110433923436052799/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2110433923436052799/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2110433923436052799"
  },
  {
   "id": "2110450567956811893",
@@ -5017,24 +4981,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115482577712590977"
  },
  {
-  "id": "2115632086707225085",
-  "title": "Interactive 3D biology explainer for oxygen transport",
-  "title_zh": "氧气传输交互式3D生物教学演示",
-  "category": "explainer",
-  "author": {
-   "handle": "slashui",
-   "name": "洛克船长"
-  },
-  "postUrl": "https://x.com/slashui/status/2115632086707225085",
-  "createdAt": "2026-10-29T02:29:30.000Z",
-  "durationMs": 30037,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2115632086707225085/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2115632086707225085/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2115632086707225085"
- },
- {
   "id": "2115785376292102495",
   "title": "Motion design created with Opus 5.5",
   "title_zh": "用Opus 5.5制作的动态设计",
@@ -5381,24 +5327,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2116832762912973220/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2116832762912973220"
- },
- {
-  "id": "2116887799274299512",
-  "title": "A knitted island generated in Three.js",
-  "title_zh": "Three.js中代码针织生成的小岛",
-  "category": "3d-scene",
-  "author": {
-   "handle": "krisyangdev",
-   "name": "Kris Yang"
-  },
-  "postUrl": "https://x.com/krisyangdev/status/2116887799274299512",
-  "createdAt": "2026-11-01T13:39:15.000Z",
-  "durationMs": 15000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2116887799274299512/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2116887799274299512/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2116887799274299512"
  },
  {
   "id": "2116893154322284929",
@@ -7279,5 +7207,78 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127448186683793494/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127448186683793494"
+ },
+ {
+  "id": "2127553053876236374",
+  "title": "Interactive 3D Arduino course running in the browser",
+  "title_zh": "在浏览器中运行的 3D Arduino 交互式课程",
+  "category": "3d-scene",
+  "author": {
+   "handle": "0xKapri",
+   "name": "Kapri"
+  },
+  "postUrl": "https://x.com/0xKapri/status/2127553053876236374",
+  "createdAt": "2026-11-30T23:59:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127553053876236374/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127553053876236374/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127553053876236374"
+ },
+ {
+  "id": "2127963830340698481",
+  "title": "Comparing tower defense games from Ergo and Opus",
+  "title_zh": "对比 Ergo 与 Opus 构建的塔防游戏",
+  "category": "comparison",
+  "author": {
+   "handle": "evanpark99",
+   "name": "Evan James Park"
+  },
+  "postUrl": "https://x.com/evanpark99/status/2127963830340698481",
+  "createdAt": "2026-12-02T03:11:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127963830340698481/video.mp4",
+  "promptShared": true,
+  "promptText": "Amazon's CEO says Ergo is 3.5x faster than Claude Opus 5.5 at about 1/10 the cost. I tested it 👇 \n\nAmazon Ergo\nCost: $0.19\nTime: 62s\n\nClaude Opus 5.5\nCost: $1.25\nTime: 8m 23s\n\nSame prompt for both: build a tower defense game in one HTML file. Then I played them.\n\nErgo's is a little plainer, but it's pretty much everything you'd want from a first version. Towers, waves and upgrades all work, and it plays well start to finish.\n\nClaude's looks better, with flashier wave animations, upgraded tower designs and target settings for each tower. But it has a game-breaking bug: placing a tower hides the controls.\n\nBottom line: for a first build, I'd pick Ergo. Its game worked first time, about 8x faster and almost 7x cheaper than Opus. It's one run, but it's a promising first test for Ergo! I'm looking forward to testing it on some harder stuff.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2127963830340698481/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2127963830340698481"
+ },
+ {
+  "id": "2128121009949556948",
+  "title": "Video edited with a single prompt on Claude",
+  "title_zh": "使用单个提示词由 Claude 剪辑的视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "davydavincii",
+   "name": "Davy ⚡️"
+  },
+  "postUrl": "https://x.com/davydavincii/status/2128121009949556948",
+  "createdAt": "2026-12-02T13:36:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128121009949556948/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128121009949556948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128121009949556948"
+ },
+ {
+  "id": "2128192351713837564",
+  "title": "Grand Theft Auto VI running on PlayStation 4",
+  "title_zh": "在 PS4 主机上安装并运行 GTA 6",
+  "category": "game",
+  "author": {
+   "handle": "RayanSMX",
+   "name": "Rayan"
+  },
+  "postUrl": "https://x.com/RayanSMX/status/2128192351713837564",
+  "createdAt": "2026-12-02T18:19:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128192351713837564"
  }
 ]
