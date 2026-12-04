@@ -4182,24 +4182,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2113025231732224063"
  },
  {
-  "id": "2113184121883435047",
-  "title": "Gemini 4 Carbon versus Opus 5.5 Three.js comparison",
-  "title_zh": "Gemini 4 Carbon与Opus 5.5的Three.js测试对比",
-  "category": "comparison",
-  "author": {
-   "handle": "AI_Screening",
-   "name": "Pranav Reddy"
-  },
-  "postUrl": "https://x.com/AI_Screening/status/2113184121883435047",
-  "createdAt": "2026-10-22T08:22:10.000Z",
-  "durationMs": 15183,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2113184121883435047/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2113184121883435047/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2113184121883435047"
- },
- {
   "id": "2113270979476545573",
   "title": "Voice-controlled smart TV interface demo",
   "title_zh": "智能电视语音控制界面演示",
@@ -4743,24 +4725,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114506454451229033/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2114506454451229033"
- },
- {
-  "id": "2114546079618257104",
-  "title": "Scroll-driven 2D to 3D architectural transitions",
-  "title_zh": "滚动交互式2D转3D建筑效果展示",
-  "category": "3d-scene",
-  "author": {
-   "handle": "SammmAing",
-   "name": "Samnang Aing"
-  },
-  "postUrl": "https://x.com/SammmAing/status/2114546079618257104",
-  "createdAt": "2026-10-26T02:34:06.000Z",
-  "durationMs": 120000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114546079618257104/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2114546079618257104/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2114546079618257104"
  },
  {
   "id": "2114728296034226583",
@@ -7280,5 +7244,41 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128192351713837564"
+ },
+ {
+  "id": "2128319961458167876",
+  "title": "Comparison of 3D lighting and shadow across models",
+  "title_zh": "多模型3D光影与细节基准测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "SPAC89",
+   "name": "Iam_"
+  },
+  "postUrl": "https://x.com/SPAC89/status/2128319961458167876",
+  "createdAt": "2026-12-03T02:46:35.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128319961458167876/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128319961458167876/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128319961458167876"
+ },
+ {
+  "id": "2128487697157435397",
+  "title": "Comparison of 3D generation with Rooster Run prompt",
+  "title_zh": "公鸡奔跑提示词的3D生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128487697157435397",
+  "createdAt": "2026-12-03T13:53:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128487697157435397/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128487697157435397/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128487697157435397"
  }
 ]
