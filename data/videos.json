@@ -648,7 +648,7 @@
   "durationMs": 240033,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2102987981695132140/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2102987981695132140/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2102987981695132140"
  },
@@ -1252,7 +1252,7 @@
   "durationMs": 31686,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103821040174698674/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2103821040174698674/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2103821040174698674"
  },
@@ -1489,7 +1489,7 @@
   "durationMs": 34700,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104094723887501736/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104094723887501736/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104094723887501736"
  },
@@ -1634,7 +1634,7 @@
   "durationMs": 103759,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104215873120764032/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104215873120764032/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104215873120764032"
  },
@@ -1797,7 +1797,7 @@
   "durationMs": 15000,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104618175803609305/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2104618175803609305/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2104618175803609305"
  },
@@ -2090,7 +2090,7 @@
   "durationMs": 270016,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2106027834217259394/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": 6,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2106027834217259394/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2106027834217259394"
  },
@@ -2329,24 +2329,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2107073547701289211/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2107073547701289211"
- },
- {
-  "id": "2107175794145386838",
-  "title": "3D animation explaining an electric motor",
-  "title_zh": "解释电动马达原理的3D动画解说",
-  "category": "comparison",
-  "author": {
-   "handle": "rubenssoto_ai",
-   "name": "Rubens Soto | AI & SaaS"
-  },
-  "postUrl": "https://x.com/rubenssoto_ai/status/2107175794145386838",
-  "createdAt": "2026-10-05T18:27:13.000Z",
-  "durationMs": 40000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2107175794145386838/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2107175794145386838/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2107175794145386838"
  },
  {
   "id": "2107488996490166538",
@@ -5177,7 +5159,7 @@
   "durationMs": 25000,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2116289885870981296/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": 5,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2116289885870981296/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2116289885870981296"
  },
@@ -5382,24 +5364,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2117045423378665704/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2117045423378665704"
- },
- {
-  "id": "2117062532439671028",
-  "title": "Two billion triangles rendered in Three.js browser",
-  "title_zh": "Three.js浏览器渲染二十亿三角形网格",
-  "category": "3d-scene",
-  "author": {
-   "handle": "sara_kumodeck",
-   "name": "Sara Chen"
-  },
-  "postUrl": "https://x.com/sara_kumodeck/status/2117062532439671028",
-  "createdAt": "2026-11-02T01:13:35.000Z",
-  "durationMs": 10000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2117062532439671028/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2117062532439671028/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2117062532439671028"
  },
  {
   "id": "2117169796290916732",
@@ -5657,25 +5621,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2118343870450954318/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2118343870450954318"
- },
- {
-  "id": "2118357912624005300",
-  "title": "Vertical animated cartoon short in Three.js",
-  "title_zh": "Three.js 制作的竖屏卡通动画短片",
-  "category": "3d-scene",
-  "author": {
-   "handle": "treyscalez",
-   "name": "trey"
-  },
-  "postUrl": "https://x.com/treyscalez/status/2118357912624005300",
-  "createdAt": "2026-11-05T15:00:58.000Z",
-  "durationMs": 33966,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2118357912624005300/video.mp4",
-  "promptShared": true,
-  "promptText": "i made this ricksclips style animation completely from scratch using opus 5.5\n\nthe style is going extremely viral rn on the internet and people are paying money just to be able to make them\n\nwell today is ur lucky day cause am giving away the full prompt to guys for free\n\nall u need is voiceover and claude to be able to make this, $0 spent on images or videos\n\n-> here's the prompt \n\n{\n \"task\": \"Make a vertical animated cartoon short of MY story, built in code: three.js r160 world + canvas-drawn 2D character cards, rendered frame by frame in headless Chromium (Playwright, swiftshader), encoded with ffmpeg. 1080x1920, 30fps, exactly as long as my voiceover. Work start to finish; only ask if script and audio don't match.\",\n \"my_inputs\": {\n  \"story\": \"[your idea, true event, legend or full script]\",\n  \"script\": \"[optional exact script]\",\n  \"voiceover\": \"[optional: attach mp3/wav]\",\n  \"length_seconds\": 30,\n  \"voice_speed\": 1.0,\n  \"captions\": false,\n  \"notes\": \"[optional: era, setting, characters, jokes]\"\n },\n \"stages\": [\n  \"A. No script: write one at ~3.7 words/s (30s~110 words): 1) hook = absurd fact, no setup 2) setting in 1-2 lines with a concrete detail 3) 2-4 escalating beats, others doubt/mock, one exaggeration joke 4) pivot 'But...'/'You see,' revealing the real mechanism with an everyday analogy 5) short ironic twist = last words. Spoken English, contractions, numbers as words, never describe what's on screen. If presented as true, web-check facts and say history/disputed/legend.\",\n  \"B. No voiceover: give script in a copyable block + word count + est. length, a short shot plan, recording tips (one warm narrator; ElevenLabs speed 1.05-1.1, stability 45-55%; pauses at sentence ends; no music). Stop and ask for the upload.\",\n  \"C. With voiceover: build everything below without stopping. Task list for progress; send a stills contact sheet before the long render.\"\n ],\n \"setup\": [\n  \"mkdir -p web/lib work stills frames out\",\n  \"npm pack three@0.160.0 -> copy package/build/three.module.js to web/lib (fallback: sparse git clone of mrdoob/three.js branch r160, folder build)\",\n  \"Playwright + Chromium (npm i -g playwright && npx playwright install chromium); launch args --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist\",\n  \"python3 numpy Pillow, ffmpeg (with rubberband)\",\n  \"Serve web/ with a tiny Node http server; render.mjs loads index.html, waits for window.ready, calls window.renderFrame(f), saves canvas.toDataURL('image/jpeg',.95) to frames/f0000.jpg. Support RESUME=1 (skip existing) and a frame list 'a-b' or '1,5,9'.\"\n ],\n \"timing\": \"If voice_speed!=1: ffmpeg -af rubberband=tempo=<speed> (pitch kept). Claude can't hear audio: align my script to speech using ffmpeg silencedetect (-35dB, 0.12s): split script into phrases at punctuation, DP-match phrases to speech segments by syllable count vs duration, penalise sentence ends inside a segment. Spread words by syllables. Write work/phrases.json; check pauses fall at sentence ends. Frames = round(duration*30). Every reaction lands 0-3 frames before its word; the final payoff lands on the final word.\",\n \"architecture\": {\n  \"files\": \"web/index.html (canvas#c 1080x1920 + module main.js), main.js (renderer, materials, world, cards, sprites, passes), story.js (SHOTS, LIGHTS, lightFor, camAt, dofAt, worldAt, actorsAt, fxAt: all pure functions of frame f), motion.js, paint.js (canvas textures), toon.js (character + creature drawing), https://t.co/MwT4jjcu22, https://t.co/3V5W7hv6gk, https://t.co/XLDraRXh1Z, https://t.co/vZbd2PyUGV (contact sheets).\",\n  \"renderer\": \"WebGLRenderer antialias:false, preserveDrawingBuffer, PCFSoft shadows 2048, sun = DirectionalLight from az/el per light preset, shadow camera centred on each shot's action (ext 8-60m), HemisphereLight, Fog(colour = sky horizon). Camera Perspective, near .08 far 1500.\",\n  \"materials\": \"MeshToonMaterial with a 2-texel gradientMap [90,255] Nearest = hard 2-step toon shading. Textures are CanvasTextures pai…",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2118357912624005300/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2118357912624005300"
  },
  {
   "id": "2118386115170496855",
@@ -6060,25 +6005,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2119538130470457833"
  },
  {
-  "id": "2119651130963537996",
-  "title": "App launch video created with Blender workflow",
-  "title_zh": "Blender 工作流制作的应用发布视频",
-  "category": "launch-film",
-  "author": {
-   "handle": "rileybrown",
-   "name": "Riley Brown"
-  },
-  "postUrl": "https://x.com/rileybrown/status/2119651130963537996",
-  "createdAt": "2026-11-09T04:39:45.000Z",
-  "durationMs": 37000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2119651130963537996/video.mp4",
-  "promptShared": true,
-  "promptText": "One shot with Opus 5.5 with my new blender video editing workflow done in less than 10min. \n\n\"Create a launch video for an app just like screen studio but showing a desktop app and iOS app\"",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2119651130963537996/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2119651130963537996"
- },
- {
   "id": "2119746949121495303",
   "title": "Interactive apartment tour built in Three.js",
   "title_zh": "Three.js打造的可交互公寓场景",
@@ -6346,7 +6272,7 @@
   "durationMs": 24000,
   "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2121549362530562403/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2121549362530562403/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2121549362530562403"
  },
@@ -6367,25 +6293,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2121635642836918385/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2121635642836918385"
- },
- {
-  "id": "2121646685319221546",
-  "title": "Fable 5.2 vs Opus 5.5 jelly orange slice",
-  "title_zh": "Fable 5.2 与 Opus 5.5 果冻橙瓣对比",
-  "category": "comparison",
-  "author": {
-   "handle": "vib3coded",
-   "name": "Vib3Coded"
-  },
-  "postUrl": "https://x.com/vib3coded/status/2121646685319221546",
-  "createdAt": "2026-11-14T16:49:22.000Z",
-  "durationMs": 17000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2121646685319221546/video.mp4",
-  "promptShared": true,
-  "promptText": "The more expensive model should do better. Right? 👀\n\nFable 5.2 vs Opus 5.5. Same prompt: make a jelly orange slice\n\nIf you hid the names and prices, which result would you pick?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2121646685319221546/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2121646685319221546"
  },
  {
   "id": "2121714155757441227",
@@ -7228,24 +7135,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128121009949556948"
  },
  {
-  "id": "2128192351713837564",
-  "title": "Grand Theft Auto VI running on PlayStation 4",
-  "title_zh": "在 PS4 主机上安装并运行 GTA 6",
-  "category": "game",
-  "author": {
-   "handle": "RayanSMX",
-   "name": "Rayan"
-  },
-  "postUrl": "https://x.com/RayanSMX/status/2128192351713837564",
-  "createdAt": "2026-12-02T18:19:31.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128192351713837564"
- },
- {
   "id": "2128319961458167876",
   "title": "Comparison of 3D lighting and shadow across models",
   "title_zh": "多模型3D光影与细节基准测试对比",
@@ -7280,5 +7169,114 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128487697157435397/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128487697157435397"
+ },
+ {
+  "id": "2128814137581125744",
+  "title": "AI video generated with Seedance and Opus",
+  "title_zh": "Seedance与Opus生成的AI视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "itsshara_ai",
+   "name": "Shara"
+  },
+  "postUrl": "https://x.com/itsshara_ai/status/2128814137581125744",
+  "createdAt": "2026-12-04T11:30:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128814137581125744/video.mp4",
+  "promptShared": true,
+  "promptText": "This AI video is an Absolute Masterpiece🔥\n\nOpus 5.5 with Seedance 2.5 is unbelievablev\n\nPrompt below:",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128814137581125744/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128814137581125744"
+ },
+ {
+  "id": "2129110673883902311",
+  "title": "Programmatically generated 3D scene in Blender",
+  "title_zh": "代码全流程生成的Blender三维场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "whizz_xD",
+   "name": "whizz"
+  },
+  "postUrl": "https://x.com/whizz_xD/status/2129110673883902311",
+  "createdAt": "2026-12-05T07:08:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129110673883902311/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129110673883902311/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2129110673883902311"
+ },
+ {
+  "id": "2129408408449351802",
+  "title": "Realistic video test with Claude Opus",
+  "title_zh": "Claude Opus写实视频生成测试",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "loic_2002",
+   "name": "Loic"
+  },
+  "postUrl": "https://x.com/loic_2002/status/2129408408449351802",
+  "createdAt": "2026-12-06T02:51:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129408408449351802/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129408408449351802/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2129408408449351802"
+ },
+ {
+  "id": "2129510962940072293",
+  "title": "Vox style explainer motion animation",
+  "title_zh": "Vox风格的解说动态图形动画",
+  "category": "explainer",
+  "author": {
+   "handle": "treyscalez",
+   "name": "trey"
+  },
+  "postUrl": "https://x.com/treyscalez/status/2129510962940072293",
+  "createdAt": "2026-12-06T09:39:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129510962940072293/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129510962940072293/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2129510962940072293"
+ },
+ {
+  "id": "2129946540277928051",
+  "title": "Forest giant 3D character modeled and rigged",
+  "title_zh": "森林巨型游戏Boss三维建模与绑定",
+  "category": "game",
+  "author": {
+   "handle": "0xKense1",
+   "name": "Kensei"
+  },
+  "postUrl": "https://x.com/0xKense1/status/2129946540277928051",
+  "createdAt": "2026-12-07T14:30:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129946540277928051/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129946540277928051/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2129946540277928051"
+ },
+ {
+  "id": "2129956932014219695",
+  "title": "Full original game made with AI stack",
+  "title_zh": "使用AI技术栈制作的完整原创游戏",
+  "category": "game",
+  "author": {
+   "handle": "Grrted",
+   "name": "Garret"
+  },
+  "postUrl": "https://x.com/Grrted/status/2129956932014219695",
+  "createdAt": "2026-12-07T15:11:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129956932014219695/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2129956932014219695/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/opus-5-5/2129956932014219695"
  }
 ]

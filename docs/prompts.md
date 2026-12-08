@@ -2,18 +2,18 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-82 Claude Opus 5.5 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Opus 5.5 on SandBase Lab. New to prompting Opus 5.5? Start with the [prompt guide](prompt-guide.md).
+80 Claude Opus 5.5 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Opus 5.5 on SandBase Lab. New to prompting Opus 5.5? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (14)
-- [Motion graphics](#motion-graphics) (29)
+- [3D scenes](#3d-scene) (13)
+- [Motion graphics](#motion-graphics) (30)
 - [Games](#game) (3)
 - [Product UI](#ui-demo) (9)
 - [Charts & diagrams](#data-viz) (1)
 - [Explainers](#explainer) (12)
-- [Launch films](#launch-film) (5)
-- [Tests & comparisons](#comparison) (9)
+- [Launch films](#launch-film) (4)
+- [Tests & comparisons](#comparison) (8)
 
 <a id="3d-scene"></a>
 
@@ -172,51 +172,6 @@ made with opus 5.5 + @threejs
 
 asked it for a tiny oil rig in a storm. 
 then i asked for godzilla 👀
-```
-
-### Vertical animated cartoon short in Three.js
-
-[@treyscalez](https://x.com/treyscalez/status/2118357912624005300) · 0:34 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2118357912624005300/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2118357912624005300?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-i made this ricksclips style animation completely from scratch using opus 5.5
-
-the style is going extremely viral rn on the internet and people are paying money just to be able to make them
-
-well today is ur lucky day cause am giving away the full prompt to guys for free
-
-all u need is voiceover and claude to be able to make this, $0 spent on images or videos
-
--> here's the prompt 
-
-{
- "task": "Make a vertical animated cartoon short of MY story, built in code: three.js r160 world + canvas-drawn 2D character cards, rendered frame by frame in headless Chromium (Playwright, swiftshader), encoded with ffmpeg. 1080x1920, 30fps, exactly as long as my voiceover. Work start to finish; only ask if script and audio don't match.",
- "my_inputs": {
-  "story": "[your idea, true event, legend or full script]",
-  "script": "[optional exact script]",
-  "voiceover": "[optional: attach mp3/wav]",
-  "length_seconds": 30,
-  "voice_speed": 1.0,
-  "captions": false,
-  "notes": "[optional: era, setting, characters, jokes]"
- },
- "stages": [
-  "A. No script: write one at ~3.7 words/s (30s~110 words): 1) hook = absurd fact, no setup 2) setting in 1-2 lines with a concrete detail 3) 2-4 escalating beats, others doubt/mock, one exaggeration joke 4) pivot 'But...'/'You see,' revealing the real mechanism with an everyday analogy 5) short ironic twist = last words. Spoken English, contractions, numbers as words, never describe what's on screen. If presented as true, web-check facts and say history/disputed/legend.",
-  "B. No voiceover: give script in a copyable block + word count + est. length, a short shot plan, recording tips (one warm narrator; ElevenLabs speed 1.05-1.1, stability 45-55%; pauses at sentence ends; no music). Stop and ask for the upload.",
-  "C. With voiceover: build everything below without stopping. Task list for progress; send a stills contact sheet before the long render."
- ],
- "setup": [
-  "mkdir -p web/lib work stills frames out",
-  "npm pack three@0.160.0 -> copy package/build/three.module.js to web/lib (fallback: sparse git clone of mrdoob/three.js branch r160, folder build)",
-  "Playwright + Chromium (npm i -g playwright && npx playwright install chromium); launch args --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist",
-  "python3 numpy Pillow, ffmpeg (with rubberband)",
-  "Serve web/ with a tiny Node http server; render.mjs loads index.html, waits for window.ready, calls window.renderFrame(f), saves canvas.toDataURL('image/jpeg',.95) to frames/f0000.jpg. Support RESUME=1 (skip existing) and a frame list 'a-b' or '1,5,9'."
- ],
- "timing": "If voice_speed!=1: ffmpeg -af rubberband=tempo=<speed> (pitch kept). Claude can't hear audio: align my script to speech using ffmpeg silencedetect (-35dB, 0.12s): split script into phrases at punctuation, DP-match phrases to speech segments by syllable count vs duration, penalise sentence ends inside a segment. Spread words by syllables. Write work/phrases.json; check pauses fall at sentence ends. Frames = round(duration*30). Every reaction lands 0-3 frames before its word; the final payoff lands on the final word.",
- "architecture": {
-  "files": "web/index.html (canvas#c 1080x1920 + module main.js), main.js (renderer, materials, world, cards, sprites, passes), story.js (SHOTS, LIGHTS, lightFor, camAt, dofAt, worldAt, actorsAt, fxAt: all pure functions of frame f), motion.js, paint.js (canvas textures), toon.js (character + creature drawing), https://t.co/MwT4jjcu22, https://t.co/3V5W7hv6gk, https://t.co/XLDraRXh1Z, https://t.co/vZbd2PyUGV (contact sheets).",
-  "renderer": "WebGLRenderer antialias:false, preserveDrawingBuffer, PCFSoft shadows 2048, sun = DirectionalLight from az/el per light preset, shadow camera centred on each shot's action (ext 8-60m), HemisphereLight, Fog(colour = sky horizon). Camera Perspective, near .08 far 1500.",
-  "materials": "MeshToonMaterial with a 2-texel gradientMap [90,255] Nearest = hard 2-step toon shading. Textures are CanvasTextures pai…
 ```
 
 ### Blender 3D scene generated with Claude Code
@@ -943,6 +898,18 @@ COLOUR — Lock four or five base colours for the whole story. Choose one blue s
 CAST — Give each character a silhouette and a defining feature readable across a room. Vary the builds: huge, thin, short. Draw large, lumpy heads with small features crowded toward the centre. Build age and weight into the outline through jowls, double chins, deep nose-to-jowl folds, stacked eye bags, and wrinkles that follow the skull. Eyes are small and hooded, with lilac whites and a heavy upper lash line. Facial hair is a solid dark or pale shape with barbed edges. Give extras the same ink treatment with fewer marks.
 
 FACES AND HANDS — Draw at least five heads per lead: neutral, blink, anger, smugness or joy, and shock. Add grief or fear where needed. Shock opens the eyes into li…
+```
+
+### AI video generated with Seedance and Opus
+
+[@itsshara_ai](https://x.com/itsshara_ai/status/2128814137581125744) · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2128814137581125744/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2128814137581125744?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
+
+```text
+This AI video is an Absolute Masterpiece🔥
+
+Opus 5.5 with Seedance 2.5 is unbelievablev
+
+Prompt below:
 ```
 
 <a id="game"></a>
@@ -1761,16 +1728,6 @@ Beats 21-32, outro: the black button expands into the page, staying pill-shaped 
 5. Sound: use a downloaded Mixkit SFX for each event - typing, send pop, each toss, drop impact, card s…
 ```
 
-### App launch video created with Blender workflow
-
-[@rileybrown](https://x.com/rileybrown/status/2119651130963537996) · 0:37 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2119651130963537996/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2119651130963537996?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-One shot with Opus 5.5 with my new blender video editing workflow done in less than 10min. 
-
-"Create a launch video for an app just like screen studio but showing a desktop app and iOS app"
-```
-
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -1880,18 +1837,6 @@ Fable cost more, but it finished 1h 15m faster. And just look at the ice, the sh
 The future looks bright and amazing. 🔥
 
 What do you guys think?
-```
-
-### Fable 5.2 vs Opus 5.5 jelly orange slice
-
-[@vib3coded](https://x.com/vib3coded/status/2121646685319221546) · 0:17 · [Watch](https://www.sandbase.ai/lab/media/x/opus-5-5/2121646685319221546/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/opus-5-5/2121646685319221546?utm_source=github&utm_medium=docs&utm_campaign=awesome-opus-5.5&utm_content=prompt-index)
-
-```text
-The more expensive model should do better. Right? 👀
-
-Fable 5.2 vs Opus 5.5. Same prompt: make a jelly orange slice
-
-If you hid the names and prices, which result would you pick?
 ```
 
 ### Comparing tower defense games from Ergo and Opus
